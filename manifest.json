@@ -1,0 +1,27 @@
+{
+  "name": "コエカケ｜声かけの記録と気づき",
+  "short_name": "コエカケ",
+  "description": "生徒をタップするだけで声かけを記録。しばらく話しかけていない子が色で分かり、ほめる・注意のバランスや週の目標の達成も見えます。",
+  "id": "/koekake/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#f59e0b",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
