@@ -1,0 +1,27 @@
+{
+  "name": "コエカケ｜声をかけた席に、日があたる",
+  "short_name": "コエカケ",
+  "description": "席をさわるだけで、だれに声をかけたかを記録。声をかけた席には朝の光があたり、しばらく話していない席は少しずつかげっていきます。きょう話したい3人、席のかたより、1か月の早送りも見られる、先生のためのアプリです。",
+  "id": "/koekake/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5f3",
+  "theme_color": "#f3f5f3",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
